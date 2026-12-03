@@ -1,0 +1,68 @@
+{
+  "dataset": {
+    "raw": 5574,
+    "clean": 5160,
+    "encoding": "UTF-8",
+    "missing": {
+      "label": 0,
+      "message": 0
+    },
+    "missing_rows": 0,
+    "duplicates": 414,
+    "raw_counts": {
+      "ham": 4827,
+      "spam": 747
+    },
+    "counts": {
+      "ham": 4518,
+      "spam": 642
+    }
+  },
+  "train_size": 4128,
+  "test_size": 1032,
+  "labels": [
+    "ham",
+    "spam"
+  ],
+  "accuracy": 0.9825581395348837,
+  "precision": 0.9661016949152542,
+  "recall": 0.890625,
+  "f1": 0.926829268292683,
+  "classification_report": {
+    "ham": {
+      "precision": 0.9846827133479212,
+      "recall": 0.995575221238938,
+      "f1-score": 0.9900990099009901,
+      "support": 904.0
+    },
+    "spam": {
+      "precision": 0.9661016949152542,
+      "recall": 0.890625,
+      "f1-score": 0.926829268292683,
+      "support": 128.0
+    },
+    "accuracy": 0.9825581395348837,
+    "macro avg": {
+      "precision": 0.9753922041315877,
+      "recall": 0.943100110619469,
+      "f1-score": 0.9584641390968365,
+      "support": 1032.0
+    },
+    "weighted avg": {
+      "precision": 0.9823780909066602,
+      "recall": 0.9825581395348837,
+      "f1-score": 0.9822516000891071,
+      "support": 1032.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      900,
+      4
+    ],
+    [
+      14,
+      114
+    ]
+  ]
+}
