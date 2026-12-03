@@ -17,6 +17,8 @@ py -3.14 -m venv .venv
 
 Letakkan `sms+spam+collection.zip` di `data/`. ZIP yang disertakan merupakan salinan file pengguna. Pembaca juga menerima file hasil ekstraksi bernama `SMSSpamCollection` di dalam `data/`. Dataset terdiri dari dua kolom tanpa header yang dipisahkan tab. Label `ham` berarti pesan biasa dan `spam` berarti spam. Sumber: [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection).
 
+Unduh [ZIP resmi UCI](https://archive.ics.uci.edu/static/public/228/sms%2Bspam%2Bcollection.zip). Dataset dibuat oleh Tiago Almeida dan Jos Hidalgo. Rujukan dataset adalah Almeida, T. & Hidalgo, J. (2011), *SMS Spam Collection*, UCI Machine Learning Repository, [DOI 10.24432/C5CC84](https://doi.org/10.24432/C5CC84). Dataset tersedia dengan lisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). ZIP disertakan dalam bentuk aslinya.
+
 Pandas membaca teks UTF-8, dengan Latin-1 sebagai cadangan jika decoding gagal. Skrip merapikan spasi di kedua ujung kolom dan menyeragamkan label menjadi huruf kecil. Baris dengan label atau isi kosong dibuang. Jika pasangan label dan pesan sama, hanya baris pertama dipertahankan. Pembersihan berlangsung di memori.
 
 | Data | Non-Spam | Spam | Total |
