@@ -55,13 +55,6 @@ Pembagian terstratifikasi 80:20 dengan `random_state=42` menghasilkan 4.128 SMS 
 
 Dari 118 SMS yang ditandai spam, 114 benar-benar spam (precision). Dari 128 spam aktual, 114 berhasil ditemukan (recall). Pipeline tersimpan di `models/sms_spam_model.pkl`. Laporan per kelas, rata-rata makro dan berbobot, ukuran pembagian, statistik dataset, dan confusion matrix tersimpan di `models/metrics.json`.
 
-## Demonstrasi untuk dosen
-
-1. Buka **Dashboard** dan jelaskan mengapa jumlah SMS biasa yang lebih besar membuat accuracy saja kurang informatif.
-2. Buka **Dataset**, bandingkan jumlah asli dengan jumlah bersih, lalu pilih filter Spam untuk melihat 642 pesan.
-3. Buka **Klasifikasi SMS**. Klik **Contoh promosi** lalu **Analisis Pesan**, dan ulangi untuk **Contoh percakapan**. Hasil uji masing-masing Spam (99,96%) dan Non-Spam (99,94%). Kosongkan kolom dan klik analisis untuk memperlihatkan validasi. Probabilitas merupakan estimasi model. Kinerja pada teks bahasa Indonesia belum dievaluasi.
-4. Buka **Evaluasi Model**. Tunjukkan 14 spam yang terlewat serta 4 pesan biasa yang keliru ditandai spam pada heatmap.
-
 ## Verifikasi
 
 Pembacaan ZIP dan hasil ekstraksi memberi data identik. Hash SHA-256 salinan ZIP sama dengan file sumber. Training berhasil, dan pipeline yang dimuat kembali menghasilkan confusion matrix yang sama pada data uji. Tidak ada teks identik yang muncul di kedua bagian data sesudah pembersihan.
